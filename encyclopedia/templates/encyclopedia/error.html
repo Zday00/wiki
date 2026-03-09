@@ -1,0 +1,12 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    Erreur
+{% endblock %}
+
+{% block body %}
+    <h1>Erreur</h1>
+    <p>{{ message }}</p>
+    
+    <a href="javascript:history.back()" class="btn btn-secondary">Retourner en arrière</a>
+{% endblock %}
